@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="98ba8d4447d962106aa464f2e16d43c9" label="Reservation" max_length="40" name="x_hotel_reservation" type="collection">
+        <element label="Room" max_length="32" name="room" reference="x_hotel_room" type="reference"/>
+        <element label="Depature" max_length="40" name="depature" type="glide_date"/>
+        <element label="Arrival" max_length="40" name="arrival" type="glide_date"/>
+        <index name="index">
+            <element name="room"/>
+        </index>
+    </element>
+</database>

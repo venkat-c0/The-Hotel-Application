@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="5b1e5cb2478de2506aa464f2e16d4319" label="Room" max_length="40" name="x_hotel_room" type="collection">
+        <element label="Number" mandatory="true" max_length="40" name="number" type="string"/>
+        <element label="Floor" mandatory="true" max_length="40" name="floor" type="integer"/>
+    </element>
+</database>

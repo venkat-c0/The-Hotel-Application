@@ -52,7 +52,6 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-04-25 04:56:56</sys_created_on>
-        <sys_id>e2ab90fe474de2506aa464f2e16d4319</sys_id>
         <sys_name>x_hotel_check_in</sys_name>
         <sys_package display_value="Hotel" source="x_hotel">a8f395beebc522004fcde08a5206fe2e</sys_package>
         <sys_policy/>
