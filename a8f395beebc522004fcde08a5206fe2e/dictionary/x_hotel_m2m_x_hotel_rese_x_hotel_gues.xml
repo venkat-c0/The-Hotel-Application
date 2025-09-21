@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="75cc494447d962106aa464f2e16d439c" label="Guests Reservation" max_length="40" name="x_hotel_m2m_x_hotel_rese_x_hotel_gues" type="collection">
+        <element attributes="encode_utf8=false" label="Guests" max_length="32" name="x_hotel_guest" reference="x_hotel_guest" type="reference"/>
+        <element attributes="encode_utf8=false" label="Reservations" max_length="32" name="x_hotel_reservation" reference="x_hotel_reservation" type="reference"/>
+        <element label="Lead" max_length="40" name="lead" type="boolean"/>
+        <index name="index">
+            <element name="x_hotel_guest"/>
+        </index>
+        <index name="index2">
+            <element name="x_hotel_reservation"/>
+        </index>
+    </element>
+</database>

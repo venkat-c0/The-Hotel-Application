@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="io_set_item">
+    <io_set_item action="INSERT_OR_UPDATE">
+        <order>400</order>
+        <sc_cat_item display_value="New Reservation">5ebb6fdb4765ae506aa464f2e16d43ce</sc_cat_item>
+        <sys_class_name>io_set_item</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-22 05:55:51</sys_created_on>
+        <sys_id>381ce31f4765ae506aa464f2e16d4371</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Reservation Guest Information.New Reservation</sys_name>
+        <sys_package display_value="Hotel" source="x_hotel">a8f395beebc522004fcde08a5206fe2e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Hotel">a8f395beebc522004fcde08a5206fe2e</sys_scope>
+        <sys_update_name>io_set_item_381ce31f4765ae506aa464f2e16d4371</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-22 06:00:42</sys_updated_on>
+        <variable_set display_value="Reservation Guest Information">ac39abd34765ae506aa464f2e16d4388</variable_set>
+    </io_set_item>
+</record_update>

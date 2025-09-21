@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Hotel CheckIn">323c593a47e9aa506aa464f2e16d43ba</sc_cat_item>
+        <sc_category display_value="Self Service">46bf993e47e9aa506aa464f2e16d4366</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-20 06:26:06</sys_created_on>
+        <sys_id>50dfd5be47e9aa506aa464f2e16d43cf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Self Service.Hotel CheckIn</sys_name>
+        <sys_package display_value="Hotel" source="x_hotel">a8f395beebc522004fcde08a5206fe2e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Hotel">a8f395beebc522004fcde08a5206fe2e</sys_scope>
+        <sys_update_name>sc_cat_item_category_50dfd5be47e9aa506aa464f2e16d43cf</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-20 06:26:06</sys_updated_on>
+    </sc_cat_item_category>
+</record_update>

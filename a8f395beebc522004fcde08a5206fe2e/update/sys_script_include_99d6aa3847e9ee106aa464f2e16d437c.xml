@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_hotel.hotelUtils</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>hotelUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var hotelUtils = Class.create();
+hotelUtils.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    isGuesisVIP: function() {
+        var vip = false;
+
+		// parsing the variable that recieved from client script
+        var guest = this.getParameter('sysparm_guest');
+
+		// GlideRecord query to determine the Guest is VIP or not.
+        var grGuest = new GlideRecord('x_hotel_guest');
+        grGuest.addQuery('sys_id', '=', guest);
+        grGuest.query();
+        if (grGuest.next()) {
+            vip = grGuest.vip;
+        }
+
+		// returning the vip flag value of a give guest to the client script.
+        return vip;
+    },
+    type: 'hotelUtils'
+})]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-14 06:30:13</sys_created_on>
+        <sys_id>99d6aa3847e9ee106aa464f2e16d437c</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>hotelUtils</sys_name>
+        <sys_package display_value="Hotel" source="x_hotel">a8f395beebc522004fcde08a5206fe2e</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Hotel">a8f395beebc522004fcde08a5206fe2e</sys_scope>
+        <sys_update_name>sys_script_include_99d6aa3847e9ee106aa464f2e16d437c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-14 06:57:09</sys_updated_on>
+    </sys_script_include>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>99d6aa3847e9ee106aa464f2e16d437c</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-14 06:30:13</sys_created_on>
+        <sys_id>8237a27847e9ee106aa464f2e16d4373</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-14 06:30:13</sys_updated_on>
+        <table>sys_script_include</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>
